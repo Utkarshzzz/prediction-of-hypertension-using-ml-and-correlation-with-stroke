@@ -1,0 +1,2 @@
+# prediction-of-hypertension-using-ml-and-correlation-with-stroke
+A Machine Learning project that predicts hypertension using algorithms like Decision Tree, Random Forest, Logistic Regression, KNN, and Naïve Bayes, and analyzes its correlation with stroke through statistical methods. The study demonstrates high accuracy models and highlights the importance of early detection for stroke prevention.
